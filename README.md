@@ -91,7 +91,13 @@ Enables early emotional distress detection.
 Ensures privacy, security, and transparency.
 
 Bridges the gap between limited counseling resources and student needs.
-
+## User Interface :
+![dq1](https://github.com/user-attachments/assets/866a0a8f-1045-4c7f-8d67-a4ab0aad9c3d)
+![dq2](https://github.com/user-attachments/assets/471a5e63-0845-4e08-aacc-ed89ac2143bb)
+![dq3](https://github.com/user-attachments/assets/8351f3ec-ce8d-48b6-b158-45a20ac39443)
+![dq4](https://github.com/user-attachments/assets/4cabcf49-0111-434e-bc74-29da14ac377b)
+![dq5](https://github.com/user-attachments/assets/02cdaf23-8f97-4371-baeb-ffa99a3125c2)
+![dq6](https://github.com/user-attachments/assets/9d279cd5-4209-40e6-a034-0b0a448234a3)
 ## FUTURE WORK
 
 Integrate speech and physiological signal analysis.
